@@ -25,3 +25,9 @@ A Work Force Management tool for all segments of shipping and logistics practice
 
 
 As an ISO 27001 and 9001 certified company, Suma Soft provides integrated IT solutions with added emphasis on security, accuracy, and quality while delivering logistics support services and solutions for 3PL companies, USA.
+
+For Free Consultation, leave a message here...
+Name : Stuart Smith 
+For USA : +1 281 764 1825
+info@sumasoft.com
+[http://www.sumasoft.com/bpo-services-usa/logistics-bpo-solutions-usa/](http://www.sumasoft.com/bpo-services-usa/logistics-bpo-solutions-usa/)
